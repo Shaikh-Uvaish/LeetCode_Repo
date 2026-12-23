@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0058-length-of-last-word](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/0125-valid-palindrome) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Array
 |  |
 | ------- |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0066-plus-one](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/0066-plus-one) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Trie
 |  |
 | ------- |
