@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0035-search-insert-position](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/0088-merge-sorted-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -130,4 +131,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/0022-generate-parentheses) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/Shaikh-Uvaish/LeetCode_Repo/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
